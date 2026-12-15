@@ -233,9 +233,488 @@
 
   </section>
 
-  <!-- PART 2 WILL CONTINUE HERE -->
+  
+<!-- PROJECTS SECTION -->
+
+<section class="section" id="projects">
+
+  <div class="section-header">
+    <div>
+      <p class="section-label">02 / SELECTED WORK</p>
+      <h2>Projects that solve problems.</h2>
+    </div>
+    <p>Practical engineering across AI, ML and production systems.</p>
+  </div>
+
+  <div class="filters">
+    <button class="filter active" data-filter="all" aria-pressed="true">All projects</button>
+    <button class="filter" data-filter="mlops" aria-pressed="false">MLOps</button>
+    <button class="filter" data-filter="ml" aria-pressed="false">Machine Learning</button>
+    <button class="filter" data-filter="ai" aria-pressed="false">Generative AI</button>
+  </div>
+
+  <div class="project-grid">
+
+    <article class="project" data-category="mlops">
+      <div class="project-top">
+        <span>PROJECT / 01</span>
+        <span>MLOPS</span>
+      </div>
+      <h3>End-to-End MLOps Platform</h3>
+      <p>
+        A reproducible ML lifecycle covering data validation,
+        experiment tracking, model registry, automated deployment,
+        and model monitoring.
+      </p>
+      <div class="tech-tags">
+        <span class="tag">Python</span>
+        <span class="tag">MLflow</span>
+        <span class="tag">DVC</span>
+        <span class="tag">Docker</span>
+        <span class="tag">FastAPI</span>
+      </div>
+      <div class="project-links">
+        <a href="https://github.com/its-rohitt-ops/end-to-end-mlops-platform"
+           target="_blank" rel="noopener noreferrer">
+          GitHub repository ↗
+        </a>
+      </div>
+    </article>
+
+    <article class="project" data-category="mlops">
+      <div class="project-top">
+        <span>PROJECT / 02</span>
+        <span>DEPLOYMENT</span>
+      </div>
+      <h3>Production ML API</h3>
+      <p>
+        A model-serving application with API validation,
+        containerization, automated testing, and deployment workflows.
+      </p>
+      <div class="tech-tags">
+        <span class="tag">FastAPI</span>
+        <span class="tag">Docker</span>
+        <span class="tag">Python</span>
+        <span class="tag">CI/CD</span>
+      </div>
+      <div class="project-links">
+        <a href="https://github.com/its-rohitt-ops/production-ml-api"
+           target="_blank" rel="noopener noreferrer">
+          GitHub repository ↗
+        </a>
+      </div>
+    </article>
+
+    <article class="project" data-category="ml">
+      <div class="project-top">
+        <span>PROJECT / 03</span>
+        <span>MACHINE LEARNING</span>
+      </div>
+      <h3>Predictive ML System</h3>
+      <p>
+        A structured machine learning project covering exploratory
+        analysis, feature engineering, model comparison, and evaluation.
+      </p>
+      <div class="tech-tags">
+        <span class="tag">Scikit-learn</span>
+        <span class="tag">Pandas</span>
+        <span class="tag">NumPy</span>
+        <span class="tag">Python</span>
+      </div>
+      <div class="project-links">
+        <a href="https://github.com/its-rohitt-ops/machine-learning-projects"
+           target="_blank" rel="noopener noreferrer">
+          GitHub repository ↗
+        </a>
+      </div>
+    </article>
+
+    <article class="project" data-category="ai">
+      <div class="project-top">
+        <span>PROJECT / 04</span>
+        <span>GENERATIVE AI</span>
+      </div>
+      <h3>Production RAG System</h3>
+      <p>
+        An intelligent document question-answering application
+        exploring embeddings, retrieval, vector search, and LLM evaluation.
+      </p>
+      <div class="tech-tags">
+        <span class="tag">LLMs</span>
+        <span class="tag">RAG</span>
+        <span class="tag">Embeddings</span>
+        <span class="tag">Python</span>
+      </div>
+      <div class="project-links">
+        <a href="https://github.com/its-rohitt-ops/production-rag-system"
+           target="_blank" rel="noopener noreferrer">
+          GitHub repository ↗
+        </a>
+      </div>
+    </article>
+
+  </div>
+
+</section>
+
+
+<!-- INTERACTIVE MLOPS ARCHITECTURE -->
+
+<section class="section" id="architecture">
+
+  <div class="section-header">
+    <div>
+      <p class="section-label">03 / SYSTEM DESIGN</p>
+      <h2>Inside an MLOps pipeline.</h2>
+    </div>
+    <p>Select each component to explore its role in the ML lifecycle.</p>
+  </div>
+
+  <div class="architecture">
+
+    <p class="arch-intro">
+      An example architecture for a reproducible,
+      production-oriented machine learning workflow.
+    </p>
+
+    <div class="arch-flow">
+
+      <button class="arch-node active"
+        aria-pressed="true"
+        data-title="Data ingestion"
+        data-description="Collect source data, validate its availability, and maintain traceable dataset versions.">
+        <small>01 / DATA</small>
+        <strong>Data ingestion</strong>
+      </button>
+
+      <button class="arch-node"
+        aria-pressed="false"
+        data-title="Data validation"
+        data-description="Check schemas, missing values, data quality, and expected feature distributions before training.">
+        <small>02 / QUALITY</small>
+        <strong>Validation</strong>
+      </button>
+
+      <button class="arch-node"
+        aria-pressed="false"
+        data-title="Model training"
+        data-description="Run reproducible training experiments, tune hyperparameters, and track metrics using MLflow.">
+        <small>03 / TRAINING</small>
+        <strong>Model training</strong>
+      </button>
+
+      <button class="arch-node"
+        aria-pressed="false"
+        data-title="Model registry"
+        data-description="Store model versions, track evaluation results, and manage approved model artifacts.">
+        <small>04 / REGISTRY</small>
+        <strong>Model registry</strong>
+      </button>
+
+      <button class="arch-node"
+        aria-pressed="false"
+        data-title="Containerization"
+        data-description="Package the inference application and dependencies into a reproducible Docker image.">
+        <small>05 / BUILD</small>
+        <strong>Docker build</strong>
+      </button>
+
+      <button class="arch-node"
+        aria-pressed="false"
+        data-title="Model deployment"
+        data-description="Serve approved model versions through an API, with deployment checks and rollback considerations.">
+        <small>06 / SERVING</small>
+        <strong>FastAPI deployment</strong>
+      </button>
+
+      <button class="arch-node"
+        aria-pressed="false"
+        data-title="Monitoring"
+        data-description="Observe API health, latency, prediction behavior, and data quality over time.">
+        <small>07 / OBSERVABILITY</small>
+        <strong>Monitoring</strong>
+      </button>
+
+      <button class="arch-node"
+        aria-pressed="false"
+        data-title="Continuous improvement"
+        data-description="Use monitoring signals and new data to trigger evaluation, retraining, and controlled model releases.">
+        <small>08 / ITERATION</small>
+        <strong>Retraining</strong>
+      </button>
+
+    </div>
+
+    <div class="arch-detail" aria-live="polite">
+      <h3 id="arch-title">Data ingestion</h3>
+      <p id="arch-description">
+        Collect source data, validate its availability,
+        and maintain traceable dataset versions.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- PROFESSIONAL SKILLS -->
+
+<section class="section" id="skills">
+
+  <div class="section-header">
+    <div>
+      <p class="section-label">04 / TECHNICAL TOOLKIT</p>
+      <h2>Tools behind the work.</h2>
+    </div>
+    <p>A growing toolkit for engineering intelligent systems.</p>
+  </div>
+
+  <div class="skills-grid">
+
+    <article class="skill-card">
+      <h3>Programming</h3>
+      <p>
+        Python<br>
+        SQL<br>
+        Git<br>
+        Linux / Bash
+      </p>
+    </article>
+
+    <article class="skill-card">
+      <h3>Machine Learning</h3>
+      <p>
+        Scikit-learn<br>
+        Pandas<br>
+        NumPy<br>
+        Model evaluation
+      </p>
+    </article>
+
+    <article class="skill-card">
+      <h3>Deep Learning & AI</h3>
+      <p>
+        PyTorch<br>
+        TensorFlow<br>
+        Hugging Face<br>
+        LLMs / RAG
+      </p>
+    </article>
+
+    <article class="skill-card">
+      <h3>MLOps</h3>
+      <p>
+        MLflow<br>
+        DVC<br>
+        Model registry<br>
+        Experiment tracking
+      </p>
+    </article>
+
+    <article class="skill-card">
+      <h3>DevOps</h3>
+      <p>
+        Docker<br>
+        GitHub Actions<br>
+        CI/CD<br>
+        Kubernetes
+      </p>
+    </article>
+
+    <article class="skill-card">
+      <h3>Cloud & APIs</h3>
+      <p>
+        AWS<br>
+        FastAPI<br>
+        REST APIs<br>
+        Terraform
+      </p>
+    </article>
+
+  </div>
+
+</section>
+
+
+<!-- ENGINEERING PHILOSOPHY -->
+
+<section class="section" id="approach">
+
+  <div class="section-header">
+    <div>
+      <p class="section-label">05 / ENGINEERING PHILOSOPHY</p>
+      <h2>How I approach engineering.</h2>
+    </div>
+  </div>
+
+  <div class="journey">
+
+    <div class="journey-item">
+      <h3>Understand the problem</h3>
+      <p>Start with the data, constraints, and measurable objectives.</p>
+    </div>
+
+    <div class="journey-item">
+      <h3>Build reproducibly</h3>
+      <p>Version datasets, track experiments, and document decisions.</p>
+    </div>
+
+    <div class="journey-item">
+      <h3>Engineer for production</h3>
+      <p>Test, containerize, automate, and deploy with reliability in mind.</p>
+    </div>
+
+    <div class="journey-item">
+      <h3>Monitor and improve</h3>
+      <p>Observe system behavior and improve models through evidence.</p>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- CONTACT SECTION -->
+
+<section class="section" id="contact">
+
+  <div class="contact">
+
+    <div>
+      <p class="section-label">06 / LET'S CONNECT</p>
+
+      <h2>Let's build something intelligent.</h2>
+
+      <p>
+        Interested in AI, machine learning, MLOps,
+        and engineering? Let's connect.
+      </p>
+
+      <div class="socials">
+
+        <a href="https://github.com/its-rohitt-ops"
+           target="_blank" rel="noopener noreferrer">
+          GitHub ↗
+        </a>
+
+        <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"
+           target="_blank" rel="noopener noreferrer">
+          LinkedIn ↗
+        </a>
+
+        <a href="mailto:itsrohitt.ops@gmail.com">
+          Email ↗
+        </a>
+
+      </div>
+    </div>
+
+    <a class="btn btn-primary"
+       href="mailto:itsrohitt.ops@gmail.com">
+      Say hello ↗
+    </a>
+
+  </div>
+
+</section>
+
+
 
 </main>
+
+<!-- FOOTER -->
+
+<footer class="wrap">
+
+  <span>
+    © <span id="year">2026</span> Rohitt.
+    Built with curiosity and code.
+  </span>
+
+  <a href="#home">Back to top ↑</a>
+
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+  // PROJECT FILTERING
+
+  const filters = document.querySelectorAll(".filter");
+  const projects = document.querySelectorAll(".project");
+
+  filters.forEach(button => {
+
+    button.addEventListener("click", () => {
+
+      const selected = button.dataset.filter;
+
+      filters.forEach(item => {
+
+        const active = item === button;
+
+        item.classList.toggle("active", active);
+
+        item.setAttribute(
+          "aria-pressed",
+          String(active)
+        );
+
+      });
+
+      projects.forEach(project => {
+
+        project.hidden =
+          selected !== "all" &&
+          project.dataset.category !== selected;
+
+      });
+
+    });
+
+  });
+
+
+  // INTERACTIVE MLOPS ARCHITECTURE
+
+  const nodes = document.querySelectorAll(".arch-node");
+
+  const archTitle =
+    document.getElementById("arch-title");
+
+  const archDescription =
+    document.getElementById("arch-description");
+
+  nodes.forEach(node => {
+
+    node.addEventListener("click", () => {
+
+      nodes.forEach(item => {
+        item.classList.remove("active");
+        item.setAttribute("aria-pressed", "false");
+      });
+
+      node.classList.add("active");
+      node.setAttribute("aria-pressed", "true");
+
+      archTitle.textContent = node.dataset.title;
+
+      archDescription.textContent =
+        node.dataset.description;
+
+    });
+
+  });
+
+
+  // DYNAMIC COPYRIGHT YEAR
+
+  document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+</script>
 
 </body>
 </html>
