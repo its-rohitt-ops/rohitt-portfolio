@@ -4,53 +4,63 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101210">
+  <meta name="theme-color" content="#0a0a0a">
 
   <title>Rohitt | AI/ML & MLOps Engineer</title>
 
-  <meta name="description" content="Rohitt - AI/ML and MLOps Engineer building intelligent systems, production-ready machine learning pipelines and scalable AI applications.">
+  <meta name="description" content="Rohitt - AI/ML and MLOps Engineer building intelligent systems, production-ready ML pipelines and scalable AI applications.">
   <meta name="keywords" content="Rohitt, AI Engineer, Machine Learning, MLOps, Python, Deep Learning, Generative AI">
   <meta name="author" content="Rohitt">
   <meta name="robots" content="index, follow">
 
+  <!-- Open Graph -->
   <meta property="og:title" content="Rohitt | AI/ML & MLOps Engineer">
   <meta property="og:description" content="Building intelligence. Shipping impact.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://its-rohitt-ops.github.io/">
+  <meta property="og:image" content="https://its-rohitt-ops.github.io/og-image.png">
 
+  <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Rohitt | AI/ML & MLOps Engineer">
+  <meta name="twitter:description" content="Building intelligence. Shipping impact.">
 
+  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- GSAP + ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- Lenis Smooth Scroll -->
+  <script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
+
+  <!-- Spline 3D -->
+  <script type="module" src="https://unpkg.com/@splinetool/viewer@1.9.2/build/spline-viewer.js"></script>
 
   <link rel="stylesheet" href="style.css">
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Rohitt",
-    "jobTitle": "AI/ML and MLOps Engineer",
-    "url": "https://its-rohitt-ops.github.io/",
-    "sameAs": [
-      "https://github.com/its-rohitt-ops",
-      "https://www.linkedin.com/in/YOUR-LINKEDIN/"
-    ],
-    "knowsAbout": [
-      "Artificial Intelligence",
-      "Machine Learning",
-      "MLOps",
-      "Python",
-      "Deep Learning",
-      "Generative AI"
-    ]
-  }
-  </script>
 </head>
 
+
 <body>
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-content">
+      <div class="preloader-logo">rohitt<span>.</span></div>
+      <div class="preloader-bar">
+        <div class="preloader-fill"></div>
+      </div>
+      <div class="preloader-percent">0%</div>
+    </div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+
 
 <header class="topbar">
   <div class="wrap nav">
@@ -80,51 +90,57 @@
 
   <!-- HERO SECTION -->
 
-  <section class="hero">
+  <section class="hero" id="home">
 
+    <!-- Spline 3D Background -->
+    <div class="hero-spline">
+      <spline-viewer
+        url="https://prod.spline.design/your-scene-id/scene.splinecode"
+        background="transparent"
+        camera-controls
+        auto-rotate
+        auto-rotate-delay="5000"
+      ></spline-viewer>
+    </div>
+  
+    <!-- Gradient overlay for readability -->
+    <div class="hero-overlay"></div>
+  
     <div class="hero-content">
-
-      <div class="status">
+  
+      <div class="status" id="status-tag">
         <span class="dot"></span>
         AI / ML ENGINEERING PORTFOLIO
       </div>
-
+  
       <p class="eyebrow">HELLO, I'M ROHITT</p>
-
+  
       <h1>
         Building intelligence.<br>
-        <span>Shipping impact.</span>
+        <span class="gradient-text">Shipping impact.</span>
       </h1>
-
+  
+      <!-- Typing effect -->
       <p class="hero-description">
-        I build intelligent systems, engineer machine learning
-        pipelines, and work towards deploying reliable,
-        production-ready AI applications.
+        I build intelligent systems, engineer ML pipelines, and
+        <span class="typed-text" id="typed"></span>
       </p>
-
+  
       <div class="hero-actions">
-
         <a class="btn btn-primary" href="#projects">
           Explore projects ↗
         </a>
-
-        <a class="btn btn-outline"
-           href="assets/rohitt-resume.pdf"
-           target="_blank"
-           rel="noopener noreferrer">
+        <a class="btn btn-outline" href="assets/rohitt-resume.pdf" target="_blank">
           Download resume ↓
         </a>
-
       </div>
-
+  
     </div>
-
+  
+    <!-- Hero side panel -->
     <aside class="hero-panel">
-
       <p class="panel-label">CORE DISCIPLINES</p>
-
       <h3>Engineering across the ML lifecycle.</h3>
-
       <div class="tech-tags">
         <span class="tag">Python</span>
         <span class="tag">Machine Learning</span>
@@ -134,34 +150,24 @@
         <span class="tag">Docker</span>
         <span class="tag">Cloud</span>
       </div>
-
       <hr class="panel-divider">
-
       <p class="panel-label">CONNECT WITH ME</p>
-
       <div class="socials">
-
-        <a href="https://github.com/its-rohitt-ops"
-           target="_blank"
-           rel="noopener noreferrer">
-          GitHub ↗
-        </a>
-
-        <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"
-           target="_blank"
-           rel="noopener noreferrer">
-          LinkedIn ↗
-        </a>
-
-        <a href="mailto:itsrohitt.ops@gmail.com">
-          Email ↗
-        </a>
-
+        <a href="https://github.com/its-rohitt-ops" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a href="mailto:itsrohitt.ops@gmail.com">Email ↗</a>
       </div>
-
     </aside>
-
+  
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M12 5v14M5 12l7 7 7-7" />
+      </svg>
+    </div>
+  
   </section>
+
 
 
   <!-- ABOUT SECTION -->
