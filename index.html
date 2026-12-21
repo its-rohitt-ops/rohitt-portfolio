@@ -863,6 +863,46 @@
 
   // Dynamic copyright year
   document.getElementById('year').textContent = new Date().getFullYear();
+
+
+  /* ============================================
+   AUTO-HIDING NAVBAR
+   ============================================ */
+  const navbar = document.querySelector('.topbar');
+  let lastScrollY = window.scrollY;
+  let ticking = false;
+  
+  function updateNavbar() {
+    const currentScrollY = window.scrollY;
+  
+    if (currentScrollY > 100) {
+      // Scrolled down past hero
+      if (currentScrollY > lastScrollY) {
+        // Scrolling down → hide
+        navbar.classList.add('nav-hidden');
+      } else {
+        // Scrolling up → show
+        navbar.classList.remove('nav-hidden');
+      }
+    } else {
+      // Near top → always show
+      navbar.classList.remove('nav-hidden');
+    }
+  
+    lastScrollY = currentScrollY;
+    ticking = false;
+  }
+  
+  window.addEventListener('scroll', () => {
+    if (!ticking) {
+      window.requestAnimationFrame(() => {
+        updateNavbar();
+        ticking = false;
+      });
+      ticking = true;
+    }
+  });
+
 </script>
 
 
