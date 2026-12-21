@@ -844,3 +844,12 @@ footer.wrap a:hover {
     display: none;
   }
 }
+
+/* --- Auto-hiding Navbar --- */
+.topbar {
+  transition: transform 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.topbar.nav-hidden {
+  transform: translateY(-120%);
+}
